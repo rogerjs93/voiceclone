@@ -1,0 +1,61 @@
+
+# --- Audio / voice (may be personal) ---
+# --- Data & PHI: never publish ---
+# --- Databases with real content ---
+# --- Model weights ---
+# --- Python / Node / OS ---
+# --- Secrets ---
+*.bdf
+*.ckpt
+*.db
+*.edf
+*.egg-info/
+*.env
+*.fif
+*.flac
+*.h5
+*.key
+*.m4a
+*.mgz
+*.mp3
+*.nii
+*.nii.gz
+*.ogg
+*.onnx
+*.pem
+*.pt
+*.pth
+*.py[cod]
+*.safetensors
+*.set
+*.sqlite
+*.sqlite3
+*.token
+*.wav
+.DS_Store
+.env
+.idea/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.vscode/
+Thumbs.db
+__pycache__/
+audio/
+build/
+checkpoints/
+data/
+derivatives/
+dist/
+enroll/
+enrollment/
+env/
+id_rsa*
+models/
+node_modules/
+outputs/
+recordings/
+registry.db
+samples/
+venv/
+weights/
